@@ -34,13 +34,6 @@
 | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 83k | AI 把文档/主题变成原生可编辑的 PowerPoint |
 | [ai-ppt-template/free-ppt-template](https://github.com/ai-ppt-template/free-ppt-template) | 0.8k | 4000+ AI 生成的 PPT 模板 |
 
-## 📄 简历模板
-
-| 项目 | Star | 说明 |
-| --- | --- | --- |
-| [posquit0/Awesome-CV](https://github.com/posquit0/Awesome-CV) | 29k | LaTeX 简历模板，排版出色 |
-| [resumejob/awesome-resume](https://github.com/resumejob/awesome-resume) | 7.5k | 中文简历模板、程序员简历例句 |
-
 ## 🏠 软件平替与自托管
 
 | 项目 | Star | 说明 |
