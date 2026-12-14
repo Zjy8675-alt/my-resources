@@ -1,7 +1,7 @@
 # 我的资源库 📚
 
 在 GitHub 上攒的宝藏项目导航，按用途分类，持续更新。
-（Star 数为 2026-12-07 整理时的数据；看到好项目就往这里加，值得长期留的再 Fork 一份到自己账号。）
+（Star 数为 2026-12-14 整理时的数据（旧条目为此前数据）；看到好项目就往这里加，值得长期留的再 Fork 一份到自己账号。）
 
 ## 🤖 AI 工具与提示词
 
@@ -22,12 +22,15 @@
 | [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) | 11k | MCP 全栈框架 |
 | [Louis-CFM/coucou](https://github.com/Louis-CFM/coucou) | 7.6k | Mac 刘海小工具，实时监控 AI 编程 Agent 运行状态 |
 | [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) | 3.3k | Agent Skill，用爬坡优化法提速本地大模型推理 |
+| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 62.7k | 消费级硬件（含 Apple）一键跑大模型的本地推理引擎 |
+| [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | 9.1k | 微软出品，经验驱动的编码 Agent 成本控制 |
 
 ## 🚀 效率工具
 
 | 项目 | Star | 说明 |
 | --- | --- | --- |
 | [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) | 4.3k | 本地运行的 AI 会议笔记，不用会议机器人 |
+| [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | 36k | 离线拖拽转换 300+ 格式（图片/PDF/Word/Excel/PPT/视频/音频） |
 
 ## ⚙️ 自动化工作流
 
@@ -42,6 +45,7 @@
 | --- | --- | --- |
 | [storytold/filmcraft](https://github.com/storytold/filmcraft) | 19.6k | 纯 Rust 从零编写的开源非线性视频编辑器 |
 | [openfilm/openfilm](https://github.com/openfilm/openfilm) | 10.5k | 开源 AI 视频 Agent，把编码 Agent 变成视频 Agent |
+| [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | 18.9k | 逐镜头逆向拆解任意视频（实拍/AI/代码生成），输出 VIDEO.md 格式 |
 
 ## 📊 PPT 与演示
 
@@ -50,6 +54,7 @@
 | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 83k | AI 把文档/主题变成原生可编辑的 PowerPoint |
 | [ai-ppt-template/free-ppt-template](https://github.com/ai-ppt-template/free-ppt-template) | 0.8k | 4000+ AI 生成的 PPT 模板 |
 | [storytold/deckcraft](https://github.com/storytold/deckcraft) | 5.1k | 纯 Rust 编写的开源演示文稿应用 |
+| [forguse/ref-to-pptx-skill](https://github.com/forguse/ref-to-pptx-skill) | 0.9k | 从视觉参考拆解生成可编辑 PowerPoint 的制作 Skill |
 
 ## 🔬 科技研究
 
@@ -62,6 +67,7 @@
 | 项目 | Star | 说明 |
 | --- | --- | --- |
 | [marclou/mailcheap](https://github.com/marclou/mailcheap) | 1.8k | 按实际发送量计费的开源 Newsletter 工具 |
+| [boringmarketer/boring-marketing-skills](https://github.com/boringmarketer/boring-marketing-skills) | 1.1k | 32 个免费营销 Agent 技能：调研、定位、文案、SEO、广告、邮件 |
 
 ## 📚 免费电子书与学习资料
 
@@ -90,6 +96,13 @@
 | [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy) | 28k | WireGuard 最简部署 |
 | [CluvexStudio/ZedSecure](https://github.com/CluvexStudio/ZedSecure) | 1.1k | 多内核代理客户端（Android/桌面），集成 Xray、sing-box 等 |
 | [Mistgate/mistgate](https://github.com/Mistgate/mistgate) | 0.3k | 自托管 VPN 面板，一键部署 Hysteria2、VLESS REALITY |
+| [xmwengxing/CFPilot](https://github.com/xmwengxing/CFPilot) | 2.9k | Cloudflare Workers 代理微内核，真连接优选面板，一键部署（用户在用） |
+
+## 🎮 Switch 2 破解与自制工具
+
+| 项目 | Star | 说明 |
+| --- | --- | --- |
+| [ouncebrew/kaihen](https://github.com/ouncebrew/kaihen) | 0.5k | Switch 2 自制环境/极简 CFW；仅固件 23.0.1、重启失效，有变砖风险，实验性 |
 
 ## 使用方式
 
